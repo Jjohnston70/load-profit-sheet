@@ -1,0 +1,18 @@
+Date,Load ID,Account,Description,Amount
+2026-11-02,L-1001,Freight Revenue,"Pueblo, CO to Amarillo, TX",1450.00
+2026-11-02,L-1001,Fuel,"Pueblo, CO to Amarillo, TX (352 mi incl. deadhead)",-210.66
+2026-11-02,L-1001,Factoring Fees,"Pueblo, CO to Amarillo, TX",-43.50
+2026-11-03,L-1002,Freight Revenue,"Amarillo, TX to Oklahoma City, OK",780.00
+2026-11-03,L-1002,Fuel,"Amarillo, TX to Oklahoma City, OK (355 mi incl. deadhead)",-203.17
+2026-11-03,L-1002,Factoring Fees,"Amarillo, TX to Oklahoma City, OK",-23.40
+2026-11-03,L-1002,Tolls and Lumper,"Amarillo, TX to Oklahoma City, OK",-25.00
+2026-11-05,L-1003,Freight Revenue,"Oklahoma City, OK to Dallas, TX",640.00
+2026-11-05,L-1003,Fuel,"Oklahoma City, OK to Dallas, TX (386 mi incl. deadhead)",-216.75
+2026-11-05,L-1003,Factoring Fees,"Oklahoma City, OK to Dallas, TX",-19.20
+2026-11-06,L-1004,Freight Revenue,"Dallas, TX to Albuquerque, NM",2350.00
+2026-11-06,L-1004,Fuel,"Dallas, TX to Albuquerque, NM (670 mi incl. deadhead)",-381.38
+2026-11-06,L-1004,Factoring Fees,"Dallas, TX to Albuquerque, NM",-70.50
+2026-11-06,L-1004,Tolls and Lumper,"Dallas, TX to Albuquerque, NM",-60.00
+2026-11-09,L-1005,Freight Revenue,"Albuquerque, NM to Grand Junction, CO",900.00
+2026-11-09,L-1005,Fuel,"Albuquerque, NM to Grand Junction, CO (625 mi incl. deadhead)",-379.81
+2026-11-09,L-1005,Factoring Fees,"Albuquerque, NM to Grand Junction, CO",-27.00

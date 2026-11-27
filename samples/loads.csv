@@ -1,0 +1,6 @@
+load_id,date,origin,destination,rate,loaded_miles,deadhead_miles,fuel_price,other_costs
+L-1001,2026-11-02,"Pueblo, CO","Amarillo, TX",1450,312,40,3.89,0
+L-1002,2026-11-03,"Amarillo, TX","Oklahoma City, OK",780,260,95,3.72,25
+L-1003,2026-11-05,"Oklahoma City, OK","Dallas, TX",640,206,180,3.65,0
+L-1004,2026-11-06,"Dallas, TX","Albuquerque, NM",2350,640,30,3.70,60
+L-1005,2026-11-09,"Albuquerque, NM","Grand Junction, CO",900,415,210,3.95,0
